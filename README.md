@@ -12,7 +12,14 @@ the same structure, the same behaviour and the same care for details.
 | **Interior Refine** | Home Assistant's default, refined. Familiar rooms, finished with care. |
 | **Interior Atelier** | A study at dusk. Oak, dark green and soft light for the home you live in. |
 
-<!-- Screenshots: one dashboard shot per theme, light and dark side by side (images/). -->
+More about Interior, its design and the story behind it: **[matthiaswunsch.com/interior](https://matthiaswunsch.com/interior/)**
+
+| | Light | Dark |
+|---|---|---|
+| **Refine** | ![Interior Refine, light mode](images/refine-light.jpg) | ![Interior Refine, dark mode](images/refine-dark.jpg) |
+| **Atelier** | ![Interior Atelier, light mode](images/atelier-light.jpg) | ![Interior Atelier, dark mode](images/atelier-dark.jpg) |
+
+<sub>Screenshots: Home Assistant 2026.12 with its demo entities, card-mod and all companion scripts.</sub>
 
 ---
 
@@ -115,17 +122,17 @@ Then load the scripts on every page via `extra_module_url` (merge this with your
 frontend:
   themes: !include_dir_merge_named themes
   extra_module_url:
-    - /local/interior-fonts.js?v=1.0.0
-    - /local/interior-charts.js?v=1.0.0
-    - /local/interior-press.js?v=1.0.0
-    - /local/interior-glow.js?v=1.0.0
-    - /local/interior-badges.js?v=1.0.0
-    - /local/interior-titles.js?v=1.0.0
-    - /local/interior-brands.js?v=1.0.0
-    - /local/interior-motion.js?v=1.0.0
-    - /local/interior-ambient.js?v=1.0.0
-    - /local/interior-type.js?v=1.0.0
-    - /local/interior-markdown.js?v=1.0.0
+    - /local/interior-fonts.js?v=0.1.0
+    - /local/interior-charts.js?v=0.1.0
+    - /local/interior-press.js?v=0.1.0
+    - /local/interior-glow.js?v=0.1.0
+    - /local/interior-badges.js?v=0.1.0
+    - /local/interior-titles.js?v=0.1.0
+    - /local/interior-brands.js?v=0.1.0
+    - /local/interior-motion.js?v=0.1.0
+    - /local/interior-ambient.js?v=0.1.0
+    - /local/interior-type.js?v=0.1.0
+    - /local/interior-markdown.js?v=0.1.0
 ```
 
 Restart Home Assistant after changing `frontend:`.
